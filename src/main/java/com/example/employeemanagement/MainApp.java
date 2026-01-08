@@ -8,18 +8,18 @@ public class MainApp {
 
         List<Employee> employees = EmployeeService.getSampleEmployees();
 
-        System.out.println("All Employees:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("All Employees:");
         employees.forEach(System.out::println);
 
-        System.out.println("\nIT Department Employees:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nIT Department Employees:");
         EmployeeService.filterByDepartment(employees, "IT")
                 .forEach(System.out::println);
 
-        System.out.println("\nHighest Paid Employee:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nHighest Paid Employee:");
         EmployeeService.getHighestPaidEmployee(employees)
                 .ifPresent(System.out::println);
 
-        System.out.println("\nAverage Salary:");
-        System.out.println(EmployeeService.getAverageSalary(employees));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nAverage Salary:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(EmployeeService.getAverageSalary(employees));
     }
 }

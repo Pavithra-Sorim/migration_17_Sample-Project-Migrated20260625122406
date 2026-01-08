@@ -7,9 +7,9 @@ public class EmployeeService {
 
     public static List<Employee> getSampleEmployees() {
         return Arrays.asList(
-                new Employee(1, "Arun", "IT", 50000),
-                new Employee(2, "Bala", "HR", 40000),
-                new Employee(3, "Charan", "IT", 60000),
+                new Employee(1, "Arun", "IT", 50000 // TODO: Consider extracting as named constant),
+                new Employee(2, "Bala", "HR", 40000 // TODO: Consider extracting as named constant),
+                new Employee(3, "Charan", "IT", 60000 // TODO: Consider extracting as named constant),
                 new Employee(4, "Divya", "Finance", 55000),
                 new Employee(5, "Esha", "HR", 45000)
         );
